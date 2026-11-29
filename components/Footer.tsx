@@ -10,7 +10,7 @@ export default function Footer() {
           <div>
             <Logo />
             <p className="mt-5 max-w-xs text-[15px] leading-relaxed text-white/55">
-              Facebook Ads and digital marketing that brings Malaysian aircon and local service businesses more customers.
+              Facebook Ads and digital marketing that brings small businesses and local service companies more customers.
             </p>
             <div className="mt-6 flex gap-3">
               <a href={site.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook page" className="glass grid h-11 w-11 place-items-center rounded-full transition hover:bg-[#1877F2]"><FacebookIcon className="h-5 w-5" /></a>
@@ -40,7 +40,7 @@ export default function Footer() {
         </div>
         <div className="mt-14 flex flex-col justify-between gap-3 border-t border-white/10 pt-7 text-sm text-white/40 md:flex-row">
           <p>&copy; {new Date().getFullYear()} SAHI MARKETING AGENCY. All rights reserved.</p>
-          <p>Facebook Ads specialists for aircon service businesses</p>
+          <p>Facebook Ads and digital marketing specialists</p>
         </div>
       </div>
     </footer>

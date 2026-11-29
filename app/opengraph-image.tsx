@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const dynamic = "force-static";
-export const alt = "SAHI MARKETING AGENCY: Facebook Ads for aircon businesses in Malaysia";
+export const alt = "SAHI MARKETING AGENCY: Facebook Ads and digital marketing";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -20,7 +20,7 @@ export default function OgImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
           <div style={{ fontSize: 76, fontWeight: 800, lineHeight: 1.02, maxWidth: 950 }}>Grow your business with powerful digital marketing</div>
-          <div style={{ fontSize: 30, color: "#FF8A80" }}>Facebook Ads specialists for aircon service businesses. 3+ years, almost PKR 10M ad spend managed.</div>
+          <div style={{ fontSize: 30, color: "#FF8A80" }}>Facebook Ads specialists. 3+ years, almost PKR 10M ad spend managed.</div>
         </div>
       </div>
     ),

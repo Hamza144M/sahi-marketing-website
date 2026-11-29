@@ -8,14 +8,14 @@ import { faqs, services } from "@/lib/content";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "SAHI MARKETING AGENCY | Facebook Ads for Aircon Service Businesses in Malaysia",
+    default: "SAHI MARKETING AGENCY | Facebook Ads & Digital Marketing Agency",
     template: "%s | SAHI MARKETING AGENCY",
   },
   description: site.description,
   keywords: [
     "Facebook Ads Malaysia",
-    "aircon marketing Malaysia",
-    "aircon service leads",
+    "Facebook Ads agency",
+    "local business marketing",
     "digital marketing agency",
     "Instagram Ads",
     "TikTok Ads",

@@ -10,10 +10,10 @@ export default function CaseStudies() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <Reveal className="max-w-2xl">
             <p className="kicker">Case studies</p>
-            <h2 className="h2 mt-5">Campaigns built for aircon businesses</h2>
+            <h2 className="h2 mt-5">Campaigns built to bring in customers</h2>
           </Reveal>
           <Reveal delay={100}>
-            <p className="lead max-w-sm">Facebook Ads and lead generation for servicing, installation and repair companies across Malaysia.</p>
+            <p className="lead max-w-sm">Facebook Ads and lead generation for local service and small businesses.</p>
           </Reveal>
         </div>
 

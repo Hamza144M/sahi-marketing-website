@@ -1,4 +1,4 @@
-import { BadgeCheck, Snowflake, Target, Timer } from "lucide-react";
+import { BadgeCheck, Store, Target, Timer } from "lucide-react";
 import Reveal from "./Reveal";
 import Counter from "./Counter";
 
@@ -6,7 +6,7 @@ const highlights = [
   { icon: Timer, value: <Counter to={3} suffix="+" />, label: "Years of experience" },
   { icon: Target, value: <Counter to={10} prefix="≈PKR " suffix="M" />, label: "Ad spend managed (almost PKR 10 million)" },
   { icon: BadgeCheck, value: "Facebook Ads", label: "Specialist agency" },
-  { icon: Snowflake, value: "Aircon", label: "Malaysia marketing experts" },
+  { icon: Store, value: "Local", label: "Service business experts" },
 ];
 
 export default function About() {
@@ -22,7 +22,7 @@ export default function About() {
             SAHI MARKETING AGENCY is a professional digital marketing agency helping businesses win more customers through paid advertising and AI-powered marketing.
           </p>
           <p className="lead">
-            We specialise in Facebook Ads for aircon service businesses in Malaysia: servicing, installation, repair and gas top-up. We know what makes a homeowner in Johor Bahru pick up the phone, and we build every campaign around that moment.
+            We specialise in Facebook Ads for small businesses and local service companies. We know what makes a customer stop scrolling and send a message, and we build every campaign around that moment.
           </p>
         </Reveal>
       </div>

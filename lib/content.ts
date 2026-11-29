@@ -25,12 +25,12 @@ export const services: { title: string; icon: ServiceIcon; body: string; feature
     title: "Facebook Ads",
     icon: "facebook",
     featured: true,
-    body: "Our specialty. Lead campaigns built for aircon servicing, installation and repair, targeted by area so your phone rings from customers you can actually reach.",
+    body: "Our specialty. Lead campaigns targeted by area and audience, so your phone rings from customers you can actually reach.",
   },
   {
     title: "Instagram Ads",
     icon: "instagram",
-    body: "Reels and Stories ads that show your work, before-and-after cleans and installs, then send people straight to WhatsApp.",
+    body: "Reels and Stories ads that show your work, before-and-after results, then send people straight to WhatsApp.",
   },
   {
     title: "YouTube Ads",
@@ -79,7 +79,7 @@ export const whyUs = [
   { title: "Creative ad design", body: "Scroll-stopping images and videos designed for each platform's format." },
   { title: "AI video marketing", body: "Fresh video creatives every month without the cost of a film crew." },
   { title: "Facebook Ads experts", body: "3+ years focused on Facebook Ads, with almost PKR 10 million in ad spend managed." },
-  { title: "Malaysia aircon experience", body: "We know the busy seasons, the common questions and what makes aircon customers book." },
+  { title: "Local business experience", body: "We know the busy seasons, the common questions and what makes local customers book." },
   { title: "Fast support", body: "Message us on WhatsApp and get a reply from the person running your ads." },
   { title: "Transparent communication", body: "Clear weekly reports: what you spent, how many leads came in and what each one cost." },
   { title: "High ROI focus", body: "We judge success by enquiries and booked jobs, not likes and impressions." },
@@ -96,10 +96,10 @@ export const process = [
 // SAMPLE CONTENT: replace with real campaign results before launch.
 export const caseStudies = [
   {
-    client: "Aircon servicing company",
-    location: "Johor Bahru",
+    client: "Home services company",
+    location: "Malaysia",
     channel: "Facebook Ads",
-    summary: "Click-to-WhatsApp campaign for general servicing and chemical wash packages.",
+    summary: "Click-to-WhatsApp campaign promoting monthly service packages.",
     metrics: [
       { label: "WhatsApp leads", value: "312" },
       { label: "Cost per lead", value: "RM 9.40" },
@@ -108,10 +108,10 @@ export const caseStudies = [
     bars: [38, 52, 47, 66, 71, 84, 92],
   },
   {
-    client: "Aircon installation specialist",
-    location: "Iskandar Puteri, Johor",
+    client: "Renovation contractor",
+    location: "Malaysia",
     channel: "Lead Generation",
-    summary: "Instant-form lead ads for new unit installation with a same-day callback flow.",
+    summary: "Instant-form lead ads for free quotes with a same-day callback flow.",
     metrics: [
       { label: "Form leads", value: "186" },
       { label: "Cost per lead", value: "RM 14.20" },
@@ -120,10 +120,10 @@ export const caseStudies = [
     bars: [22, 30, 41, 39, 55, 63, 70],
   },
   {
-    client: "Aircon repair and gas top-up",
-    location: "Kulai, Johor",
-    channel: "Malaysia aircon campaign",
-    summary: "Seasonal campaign during the hottest months, combining Facebook and Instagram Reels.",
+    client: "Beauty and wellness salon",
+    location: "Malaysia",
+    channel: "Instagram & Facebook",
+    summary: "Seasonal offer campaign combining Facebook ads and Instagram Reels.",
     metrics: [
       { label: "Total enquiries", value: "428" },
       { label: "Cost per lead", value: "RM 7.80" },
@@ -137,21 +137,21 @@ export const caseStudies = [
 export const testimonials = [
   {
     name: "Client name",
-    role: "Owner, aircon service company, Johor Bahru",
+    role: "Owner, home services company",
     initials: "AS",
     quote:
       "Before working with Sahi we relied on referrals. Now WhatsApp messages come in every day and we've had to add another team.",
   },
   {
     name: "Client name",
-    role: "Director, home services business, Johor",
+    role: "Director, local services business",
     initials: "HK",
     quote:
       "They explain everything clearly. Each week I know what I spent and what came back. No confusing reports.",
   },
   {
     name: "Client name",
-    role: "Founder, aircon installation, Johor",
+    role: "Founder, retail business",
     initials: "MJ",
     quote: "The AI videos look professional and cost a fraction of a shoot. Our ads finally look like a big brand's.",
   },
@@ -168,7 +168,7 @@ export const faqs = [
   },
   {
     q: "Do you manage Facebook Ads?",
-    a: "Yes, it's our main specialty. We handle the full setup: strategy, targeting, ad creatives, copy, tracking, daily monitoring and weekly reports. In 3+ years we've managed almost PKR 10 million in ad spend, much of it for aircon service businesses in Malaysia.",
+    a: "Yes, it's our main specialty. We handle the full setup: strategy, targeting, ad creatives, copy, tracking, daily monitoring and weekly reports. In 3+ years we've managed almost PKR 10 million in ad spend.",
   },
   {
     q: "Can you create AI videos?",

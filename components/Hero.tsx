@@ -1,4 +1,4 @@
-import { MessageCircle, TrendingUp, Users, Wallet, Snowflake } from "lucide-react";
+import { MessageCircle, TrendingUp, Users, Wallet, Sparkles } from "lucide-react";
 import { FacebookIcon, InstagramIcon, TiktokIcon, WhatsappIcon, YoutubeIcon } from "./icons";
 import { waLink } from "@/lib/site";
 
@@ -31,7 +31,7 @@ function Dashboard() {
               <FacebookIcon className="h-[18px] w-[18px]" />
             </span>
             <div>
-              <p className="text-sm font-semibold">Aircon service: Johor Bahru</p>
+              <p className="text-sm font-semibold">Local service business</p>
               <p className="text-xs text-white/50">Click-to-WhatsApp campaign</p>
             </div>
           </div>
@@ -86,8 +86,8 @@ function Dashboard() {
       {/* Lead notifications */}
       <div className="absolute -bottom-6 -left-4 w-[250px] md:-left-12">
         {[
-          { name: "New lead from Skudai", msg: "Hi, can you service 3 units this Saturday?", cls: "" },
-          { name: "New lead from Tebrau", msg: "How much for a chemical wash?", cls: "toast-2" },
+          { name: "New WhatsApp lead", msg: "Hi, is there a slot available this Saturday?", cls: "" },
+          { name: "New WhatsApp lead", msg: "How much is your basic package?", cls: "toast-2" },
         ].map((t) => (
           <div key={t.name} className={`toast glass-strong absolute bottom-0 left-0 w-full rounded-2xl p-3.5 opacity-0 shadow-2xl ${t.cls}`}>
             <div className="flex items-start gap-3">
@@ -128,8 +128,8 @@ export default function Hero() {
       <div className="container relative grid items-center gap-16 lg:grid-cols-[1.05fr_1fr] lg:gap-10">
         <div className="[animation:heroIn_1s_1.2s_both]">
           <p className="glass inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm text-white/80">
-            <Snowflake className="h-4 w-4 text-red-ember" />
-            Facebook Ads specialists for aircon service businesses
+            <Sparkles className="h-4 w-4 text-red-ember" />
+            Facebook Ads specialists for growing businesses
           </p>
           <h1 className="mt-7 text-[2.9rem] font-bold leading-[0.98] sm:text-6xl md:text-7xl xl:text-[5.4rem]" style={{ fontVariationSettings: '"wdth" 85' }}>
             <span className="red-text">Grow your business</span> with powerful digital marketing
