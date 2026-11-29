@@ -178,27 +178,34 @@ export const caseStudies: CaseStudy[] = [
   },
 ];
 
-// SAMPLE CONTENT: replace with real client reviews (and photos in /public/clients) before launch.
-export const testimonials = [
+// Real recommendations from the SAHI Marketing Agency Facebook page, quoted as written.
+export const testimonials: { name: string; date: string; quote: string; initials: string; photo?: string }[] = [
   {
-    name: "Client name",
-    role: "Owner, home services company",
-    initials: "AS",
-    quote:
-      "Before working with Sahi we relied on referrals. Now WhatsApp messages come in every day and we've had to add another team.",
+    name: "Eco AirCon Cool",
+    date: "September 2026",
+    initials: "EA",
+    photo: "/clients/eco-aircon-cool.webp",
+    quote: "Eco Aircon Cool Highly recommended! Excellent advertising service, professional, reliable, and great results. Thank you for your support!",
   },
   {
-    name: "Client name",
-    role: "Director, local services business",
-    initials: "HK",
+    name: "Habib Ur Rehman Malik",
+    date: "August 2024",
+    initials: "HM",
     quote:
-      "They explain everything clearly. Each week I know what I spent and what came back. No confusing reports.",
+      "i am very happy. whith in short time i got positive result i recomend every one please contact this marketing page, very Easy very simple and very negotiatable...",
   },
   {
-    name: "Client name",
-    role: "Founder, retail business",
-    initials: "MJ",
-    quote: "The AI videos look professional and cost a fraction of a shoot. Our ads finally look like a big brand's.",
+    name: "Sohaib Munir",
+    date: "October 2024",
+    initials: "SM",
+    quote: "Trusted marketing agency I highly recommend. Must contact them for best marketing services. jazakAllah",
+  },
+  {
+    name: "Career Mentors",
+    date: "June 2024",
+    initials: "CM",
+    photo: "/clients/career-mentors.webp",
+    quote: "Excellent social media services provider with committed tasks.",
   },
 ];
 

@@ -14,8 +14,7 @@ npm run export     # fully static site in /out (Netlify, cPanel, any static host
 ## Before launch
 
 1. **Domain:** set `NEXT_PUBLIC_SITE_URL=https://yourdomain.com` (Vercel env var or `.env.local`). It's used for canonical URLs, sitemap, Open Graph and schema.
-2. **Testimonials and case studies** in `lib/content.ts` are sample content. Replace them with real client reviews and real campaign numbers, then set `showSampleTags: false` in `lib/site.ts`.
-3. **Client photos:** put images in `/public/clients/` and swap the initials avatar in `components/Testimonials.tsx` for `next/image`.
+2. **Testimonials and case studies** in `lib/content.ts` are real client reviews and Ads Manager results. Add new ones there; screenshots go in `/public/results/`, client logos in `/public/clients/`.
 
 ## Where things live
 
