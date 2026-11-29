@@ -8,6 +8,7 @@ export const site = {
   whatsappDisplay: "+92 342 6990105",
   whatsappNumber: "923426990105",
   facebook: "https://www.facebook.com/sahimarketing?mibextid=ZbWKwL",
+  instagram: "https://www.instagram.com/sahimarkeringagency/",
   // While true, testimonials and case-study figures show a small "Sample" tag.
   // Replace the content in lib/content.ts with real client data, then set this to false.
   showSampleTags: true,

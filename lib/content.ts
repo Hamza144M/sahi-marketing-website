@@ -93,45 +93,20 @@ export const process = [
   { title: "Lead generation", body: "Enquiries arrive on WhatsApp. We optimise weekly to bring the cost down." },
 ];
 
-// SAMPLE CONTENT: replace with real campaign results before launch.
-export const caseStudies = [
-  {
-    client: "Home services company",
-    location: "Malaysia",
-    channel: "Facebook Ads",
-    summary: "Click-to-WhatsApp campaign promoting monthly service packages.",
-    metrics: [
-      { label: "WhatsApp leads", value: "312" },
-      { label: "Cost per lead", value: "RM 9.40" },
-      { label: "Ad spend", value: "RM 2,930" },
-    ],
-    bars: [38, 52, 47, 66, 71, 84, 92],
-  },
-  {
-    client: "Renovation contractor",
-    location: "Malaysia",
-    channel: "Lead Generation",
-    summary: "Instant-form lead ads for free quotes with a same-day callback flow.",
-    metrics: [
-      { label: "Form leads", value: "186" },
-      { label: "Cost per lead", value: "RM 14.20" },
-      { label: "Booked jobs", value: "54" },
-    ],
-    bars: [22, 30, 41, 39, 55, 63, 70],
-  },
-  {
-    client: "Beauty and wellness salon",
-    location: "Malaysia",
-    channel: "Instagram & Facebook",
-    summary: "Seasonal offer campaign combining Facebook ads and Instagram Reels.",
-    metrics: [
-      { label: "Total enquiries", value: "428" },
-      { label: "Cost per lead", value: "RM 7.80" },
-      { label: "Reach", value: "96K" },
-    ],
-    bars: [30, 44, 58, 73, 69, 88, 95],
-  },
-];
+// Real results from the client's Meta Ads Manager (screenshot in /public/results).
+export const caseStudy = {
+  client: "Aircon service business",
+  location: "Johor Bahru, Malaysia",
+  channel: "Facebook Ads: messaging campaigns",
+  summary:
+    "Two engagement campaigns sending people straight into a chat with the business. Every result is a real customer conversation started on WhatsApp or Messenger.",
+  campaigns: [
+    { name: "Aircone Ads Dec 25", conversations: 925, costPerResult: "RM6.99", spent: "RM6.46K" },
+    { name: "Feb 25", conversations: 858, costPerResult: "RM5.01", spent: "RM4.30K" },
+  ],
+  totals: { conversations: 1783, spent: "RM10.7K+", avgCost: "about RM6" },
+  screenshot: "/results/aircon-jb-ads-manager.webp",
+};
 
 // SAMPLE CONTENT: replace with real client reviews (and photos in /public/clients) before launch.
 export const testimonials = [

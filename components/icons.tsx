@@ -17,16 +17,15 @@ export const YoutubeIcon = make(siYoutube.path);
 export const TiktokIcon = make(siTiktok.path);
 export const WhatsappIcon = make(siWhatsapp.path);
 
-export function Logo({ className = "" }: { className?: string }) {
+export function Logo({ className = "h-12", full = false }: { className?: string; full?: boolean }) {
   return (
-    <span className={`flex items-center gap-3 ${className}`}>
-      <span className="relative grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-red-ember via-red to-red-deep shadow-glow">
-        <span className="font-display text-xl font-bold leading-none">S</span>
-      </span>
-      <span className="flex flex-col leading-none">
-        <span className="font-display text-[19px] font-bold tracking-tight">SAHI</span>
-        <span className="mt-1 text-[10.5px] font-medium tracking-[0.18em] text-white/55">MARKETING AGENCY</span>
-      </span>
-    </span>
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={full ? "/logo-white.svg" : "/logo-nav.svg"}
+      alt="Sahi Marketing"
+      width={full ? 490 : 490}
+      height={full ? 288 : 262}
+      className={`w-auto ${className}`}
+    />
   );
 }

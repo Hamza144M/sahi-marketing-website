@@ -31,8 +31,8 @@ function Dashboard() {
               <FacebookIcon className="h-[18px] w-[18px]" />
             </span>
             <div>
-              <p className="text-sm font-semibold">Local service business</p>
-              <p className="text-xs text-white/50">Click-to-WhatsApp campaign</p>
+              <p className="text-sm font-semibold">Aircon service: Johor Bahru</p>
+              <p className="text-xs text-white/50">Aircone Ads Dec 25</p>
             </div>
           </div>
           <span className="flex items-center gap-1.5 rounded-full bg-emerald-400/10 px-2.5 py-1 text-xs font-medium text-emerald-300">
@@ -42,33 +42,33 @@ function Dashboard() {
 
         <div className="mt-5 grid grid-cols-3 gap-2.5">
           {[
-            { icon: Users, label: "Leads", value: "312", delta: "+38%" },
-            { icon: Wallet, label: "Cost / lead", value: "RM9.40", delta: "-21%" },
-            { icon: TrendingUp, label: "CTR", value: "4.8%", delta: "+1.2" },
+            { icon: Users, label: "Conversations", value: "925" },
+            { icon: Wallet, label: "Cost / result", value: "RM6.99" },
+            { icon: TrendingUp, label: "Spent", value: "RM6.46K" },
           ].map((m) => (
             <div key={m.label} className="rounded-2xl border border-white/[0.07] bg-white/[0.03] p-3">
               <m.icon className="h-4 w-4 text-red-ember" />
               <p className="mt-2 text-[11px] text-white/50">{m.label}</p>
               <p className="font-display text-lg font-semibold leading-tight md:text-xl">{m.value}</p>
-              <p className="text-[11px] font-medium text-emerald-300">{m.delta}</p>
+              
             </div>
           ))}
         </div>
 
         <div className="mt-4 rounded-2xl border border-white/[0.07] bg-black/30 p-4">
           <div className="mb-2 flex items-center justify-between text-xs text-white/50">
-            <span>Leads per day</span>
-            <span>Last 14 days</span>
+            <span>Conversations over time</span>
+            
           </div>
           <svg viewBox="0 0 520 170" className="h-36 w-full overflow-visible" aria-hidden>
             <defs>
               <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0" stopColor="#E10600" stopOpacity="0.45" />
-                <stop offset="1" stopColor="#E10600" stopOpacity="0" />
+                <stop offset="0" stopColor="#F70504" stopOpacity="0.45" />
+                <stop offset="1" stopColor="#F70504" stopOpacity="0" />
               </linearGradient>
               <linearGradient id="stroke" x1="0" x2="1">
-                <stop offset="0" stopColor="#7A0300" />
-                <stop offset="1" stopColor="#FF3D2E" />
+                <stop offset="0" stopColor="#8F0302" />
+                <stop offset="1" stopColor="#FF3B2F" />
               </linearGradient>
             </defs>
             {[0.25, 0.5, 0.75].map((g) => (
@@ -76,11 +76,11 @@ function Dashboard() {
             ))}
             <path d={`${line} L520 170 L0 170 Z`} fill="url(#fill)" className="opacity-0 [animation:fadeIn_1s_2s_forwards]" />
             <path d={line} fill="none" stroke="url(#stroke)" strokeWidth="3.5" strokeLinecap="round" className="chart-line" />
-            <circle cx="520" cy={170 - (80 / 90) * 170} r="6" fill="#FF3D2E" className="opacity-0 [animation:fadeIn_.4s_3.2s_forwards]" />
+            <circle cx="520" cy={170 - (80 / 90) * 170} r="6" fill="#FF3B2F" className="opacity-0 [animation:fadeIn_.4s_3.2s_forwards]" />
           </svg>
         </div>
 
-        <p className="mt-3 text-[11px] text-white/35">Sample dashboard for illustration</p>
+        <p className="mt-3 text-[11px] text-white/35">Real campaign figures from Meta Ads Manager. Chart shape is illustrative.</p>
       </div>
 
       {/* Lead notifications */}

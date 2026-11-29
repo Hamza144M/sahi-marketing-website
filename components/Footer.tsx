@@ -1,4 +1,4 @@
-import { FacebookIcon, Logo, WhatsappIcon } from "./icons";
+import { FacebookIcon, InstagramIcon, Logo, WhatsappIcon } from "./icons";
 import { navLinks, services } from "@/lib/content";
 import { site, waLink } from "@/lib/site";
 
@@ -8,12 +8,13 @@ export default function Footer() {
       <div className="container">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <Logo />
+            <Logo full className="h-24" />
             <p className="mt-5 max-w-xs text-[15px] leading-relaxed text-white/55">
               Facebook Ads and digital marketing that brings small businesses and local service companies more customers.
             </p>
             <div className="mt-6 flex gap-3">
               <a href={site.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook page" className="glass grid h-11 w-11 place-items-center rounded-full transition hover:bg-[#1877F2]"><FacebookIcon className="h-5 w-5" /></a>
+              <a href={site.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="glass grid h-11 w-11 place-items-center rounded-full transition hover:bg-gradient-to-br hover:from-[#F58529] hover:via-[#DD2A7B] hover:to-[#8134AF]"><InstagramIcon className="h-5 w-5" /></a>
               <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="glass grid h-11 w-11 place-items-center rounded-full transition hover:bg-[#25D366]"><WhatsappIcon className="h-5 w-5" /></a>
             </div>
           </div>
@@ -34,6 +35,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-[15px] text-white/55">
               <li><a className="transition hover:text-white" href={waLink()} target="_blank" rel="noopener noreferrer">WhatsApp: {site.whatsappDisplay}</a></li>
               <li><a className="transition hover:text-white" href={site.facebook} target="_blank" rel="noopener noreferrer">Facebook page</a></li>
+              <li><a className="transition hover:text-white" href={site.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></li>
               <li><a className="transition hover:text-white" href="#contact">Free consultation</a></li>
             </ul>
           </div>

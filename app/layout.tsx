@@ -57,11 +57,11 @@ const jsonLd = {
       "@id": `${site.url}/#organization`,
       name: site.name,
       url: site.url,
-      logo: `${site.url}/icon.svg`,
+      logo: `${site.url}/logo.svg`,
       image: `${site.url}/opengraph-image`,
       description: site.description,
       telephone: site.whatsappDisplay,
-      sameAs: [site.facebook],
+      sameAs: [site.facebook, site.instagram],
       areaServed: [{ "@type": "Country", name: "Malaysia" }, "Worldwide"],
       knowsAbout: services.map((s) => s.title),
       contactPoint: {

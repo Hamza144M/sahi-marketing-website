@@ -2,7 +2,7 @@
 import { useState, type FormEvent } from "react";
 import { Send } from "lucide-react";
 import Reveal from "./Reveal";
-import { FacebookIcon, WhatsappIcon } from "./icons";
+import { FacebookIcon, InstagramIcon, WhatsappIcon } from "./icons";
 import { site, waLink } from "@/lib/site";
 
 const fields = [
@@ -56,10 +56,16 @@ export default function Contact() {
                 <WhatsappIcon className="h-6 w-6" /> Chat on WhatsApp: {site.whatsappDisplay}
               </a>
 
-              <a href={site.facebook} target="_blank" rel="noopener noreferrer" className="mt-6 flex items-center gap-3 text-white/70 transition hover:text-white">
-                <span className="grid h-10 w-10 place-items-center rounded-full bg-[#1877F2]"><FacebookIcon className="h-5 w-5" /></span>
-                Follow us on Facebook
-              </a>
+              <div className="mt-6 flex flex-wrap gap-x-8 gap-y-4">
+                <a href={site.facebook} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white/70 transition hover:text-white">
+                  <span className="grid h-10 w-10 place-items-center rounded-full bg-[#1877F2]"><FacebookIcon className="h-5 w-5" /></span>
+                  Follow us on Facebook
+                </a>
+                <a href={site.instagram} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white/70 transition hover:text-white">
+                  <span className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-[#F58529] via-[#DD2A7B] to-[#8134AF]"><InstagramIcon className="h-5 w-5" /></span>
+                  Follow us on Instagram
+                </a>
+              </div>
             </Reveal>
 
             <Reveal delay={120}>

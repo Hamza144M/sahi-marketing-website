@@ -5,9 +5,9 @@
 @layer base {
   html { overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
   body { @apply bg-ink text-white font-sans antialiased; overflow-x: clip; font-feature-settings: "ss01"; }
-  ::selection { background: #E10600; color: #fff; }
+  ::selection { background: #F70504; color: #fff; }
   h1, h2, h3, h4 { @apply font-display; letter-spacing: -0.02em; }
-  :focus-visible { outline: 2px solid #FF3D2E; outline-offset: 3px; border-radius: 6px; }
+  :focus-visible { outline: 2px solid #FF3B2F; outline-offset: 3px; border-radius: 6px; }
 }
 
 @layer components {
@@ -28,7 +28,7 @@
   }
   .btn-primary {
     @apply btn text-white shadow-glow hover:shadow-glow-lg hover:-translate-y-0.5;
-    background: linear-gradient(135deg, #FF3D2E 0%, #E10600 45%, #A00400 100%);
+    background: linear-gradient(135deg, #FF3B2F 0%, #F70504 45%, #B00302 100%);
   }
   .btn-ghost {
     @apply btn glass text-white hover:bg-white/10 hover:-translate-y-0.5;
@@ -44,7 +44,7 @@
   .h2 { @apply font-display text-4xl font-semibold leading-[1.05] md:text-6xl; text-wrap: balance; }
   .lead { @apply text-lg leading-relaxed text-white/65; text-wrap: pretty; }
   .red-text {
-    background: linear-gradient(100deg, #fff 0%, #FFB3AD 35%, #FF3D2E 70%, #E10600 100%);
+    background: linear-gradient(100deg, #fff 0%, #FFB3AD 35%, #FF3B2F 70%, #F70504 100%);
     -webkit-background-clip: text; background-clip: text; color: transparent;
   }
   .grid-bg {
@@ -68,7 +68,7 @@
 .spot { position: relative; isolation: isolate; }
 .spot::before {
   content: ""; position: absolute; inset: -1px; border-radius: inherit; z-index: -1; opacity: 0; transition: opacity .4s;
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(225,6,0,0.35), transparent 45%);
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(247,5,4,0.35), transparent 45%);
 }
 .spot:hover::before { opacity: 1; }
 

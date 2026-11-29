@@ -15,10 +15,8 @@ export default function Loader() {
       className={`fixed inset-0 z-[100] grid place-items-center bg-ink transition-opacity duration-500 ${state === "hide" ? "pointer-events-none opacity-0" : "opacity-100"}`}
     >
       <div className="flex flex-col items-center gap-5">
-        <div className="relative grid h-16 w-16 place-items-center rounded-2xl bg-gradient-to-br from-red-ember via-red to-red-deep shadow-glow-lg">
-          <span className="font-display text-3xl font-bold">S</span>
-          <span className="absolute inset-0 rounded-2xl border border-red animate-pulse-ring" />
-        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/logo-white.svg" alt="" width={490} height={288} className="h-auto w-72 animate-[fadeIn_.6s_both] opacity-0" />
         <div className="h-[2px] w-40 overflow-hidden rounded-full bg-white/10">
           <div className="h-full origin-left bg-gradient-to-r from-red to-red-ember" style={{ animation: "loaderBar 1s cubic-bezier(.6,.1,.2,1) forwards" }} />
         </div>

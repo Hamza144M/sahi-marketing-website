@@ -9,15 +9,15 @@ const config: Config = {
         ink: "#0D0D0D",
         carbon: "#141416",
         graphite: "#1E1E22",
-        red: { DEFAULT: "#E10600", ember: "#FF3D2E", deep: "#7A0300" },
+        red: { DEFAULT: "#F70504", ember: "#FF3B2F", deep: "#8F0302" },
       },
       fontFamily: {
         display: ['"Bricolage Grotesque Variable"', "system-ui", "sans-serif"],
         sans: ['"Manrope Variable"', "system-ui", "sans-serif"],
       },
       boxShadow: {
-        glow: "0 0 40px -8px rgba(225,6,0,0.65)",
-        "glow-lg": "0 20px 80px -20px rgba(225,6,0,0.55)",
+        glow: "0 0 40px -8px rgba(247,5,4,0.65)",
+        "glow-lg": "0 20px 80px -20px rgba(247,5,4,0.55)",
       },
       keyframes: {
         float: { "0%,100%": { transform: "translateY(0)" }, "50%": { transform: "translateY(-14px)" } },

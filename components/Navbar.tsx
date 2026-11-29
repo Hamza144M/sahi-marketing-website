@@ -30,7 +30,7 @@ export default function Navbar() {
         aria-label="Main"
         className={`container flex items-center justify-between rounded-full transition-all duration-500 ${scrolled ? "glass-strong px-4 py-2.5 shadow-2xl md:px-5" : "px-5 md:px-8"}`}
       >
-        <a href="#home" aria-label="SAHI Marketing Agency home"><Logo /></a>
+        <a href="#home" aria-label="SAHI Marketing Agency home"><Logo className={`transition-all duration-500 ${scrolled ? "h-12 md:h-14" : "h-14 md:h-[76px]"}`} /></a>
         <ul className="hidden items-center gap-1 lg:flex">
           {navLinks.map((l) => (
             <li key={l.href}>
