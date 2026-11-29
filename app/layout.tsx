@@ -3,7 +3,7 @@ import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/manrope";
 import "./globals.css";
 import { site } from "@/lib/site";
-import { faqs, services } from "@/lib/content";
+import { services } from "@/lib/content";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -77,10 +77,6 @@ const jsonLd = {
       },
     },
     { "@type": "WebSite", "@id": `${site.url}/#website`, url: site.url, name: site.name, publisher: { "@id": `${site.url}/#organization` } },
-    {
-      "@type": "FAQPage",
-      mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
-    },
   ],
 };
 

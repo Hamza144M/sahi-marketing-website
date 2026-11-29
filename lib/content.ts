@@ -1,10 +1,10 @@
 export const navLinks = [
+  { href: "#home", label: "Home" },
   { href: "#about", label: "About" },
   { href: "#services", label: "Services" },
   { href: "#work", label: "Case studies" },
   { href: "#why-us", label: "Why us" },
   { href: "#reviews", label: "Testimonials" },
-  { href: "#faq", label: "FAQ" },
   { href: "#book", label: "Book meeting" },
   { href: "#contact", label: "Contact" },
 ];
@@ -84,14 +84,6 @@ export const whyUs = [
   { title: "Fast support", body: "Message us on WhatsApp and get a reply from the person running your ads." },
   { title: "Transparent communication", body: "Clear weekly reports: what you spent, how many leads came in and what each one cost." },
   { title: "High ROI focus", body: "We judge success by enquiries and booked jobs, not likes and impressions." },
-];
-
-export const process = [
-  { title: "Free consultation", body: "A short WhatsApp or video call about your business, goals and budget." },
-  { title: "Business analysis", body: "We review your page, past ads, competitors and service area." },
-  { title: "Marketing strategy", body: "You get a clear plan: platforms, offers, creatives and expected cost per lead." },
-  { title: "Campaign launch", body: "Ads go live with tracking in place, usually within a few days." },
-  { title: "Lead generation", body: "Enquiries arrive on WhatsApp. We optimise weekly to bring the cost down." },
 ];
 
 // Real results from clients' Meta Ads Manager (screenshots in /public/results).
@@ -219,25 +211,3 @@ export const clients: { name: string; logo: string; url?: string }[] = [
   { name: "Career Mentors", logo: "/clients/career-mentors.webp" },
 ];
 
-export const faqs = [
-  {
-    q: "How long before results?",
-    a: "Most clients see their first leads within the first week after launch. Campaigns usually settle into a steady, lower cost per lead after 3 to 4 weeks of testing and optimisation.",
-  },
-  {
-    q: "Do you work internationally?",
-    a: "Yes. We run campaigns for clients in Malaysia, the UAE (Dubai) and Saudi Arabia, and work remotely with businesses anywhere. Everything runs through WhatsApp, video calls and shared reports, so location is never a problem.",
-  },
-  {
-    q: "Do you manage Facebook Ads?",
-    a: "Yes, it's our main specialty. We handle the full setup: strategy, targeting, ad creatives, copy, tracking, daily monitoring and weekly reports. In 3+ years we've managed almost PKR 10 million in ad spend.",
-  },
-  {
-    q: "Can you create AI videos?",
-    a: "Yes. We produce AI-generated ad videos with voiceovers, captions and branded scenes, ready for Facebook, Instagram, TikTok and YouTube.",
-  },
-  {
-    q: "How do we start?",
-    a: "Send us a message on WhatsApp or fill in the contact form. We'll book a free consultation, look at your business and send you a plan with no obligation.",
-  },
-];

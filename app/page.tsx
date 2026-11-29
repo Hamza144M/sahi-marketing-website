@@ -7,9 +7,7 @@ import About from "@/components/About";
 import Services from "@/components/Services";
 import CaseStudies from "@/components/CaseStudies";
 import WhyUs from "@/components/WhyUs";
-import Process from "@/components/Process";
 import Testimonials from "@/components/Testimonials";
-import FAQ from "@/components/FAQ";
 import BookMeeting from "@/components/BookMeeting";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -28,9 +26,7 @@ export default function Home() {
         <Services />
         <CaseStudies />
         <WhyUs />
-        <Process />
         <Testimonials />
-        <FAQ />
         <BookMeeting />
         <Contact />
       </main>
