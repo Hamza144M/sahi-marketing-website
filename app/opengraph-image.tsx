@@ -21,7 +21,7 @@ export default function OgImage() {
         <img src={logo} width={294} height={173} alt="" />
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
           <div style={{ fontSize: 76, fontWeight: 800, lineHeight: 1.02, maxWidth: 950 }}>Grow your business with powerful digital marketing</div>
-          <div style={{ fontSize: 30, color: "#FF8A80" }}>Facebook Ads specialists. 3+ years, PKR 7 million spent on Facebook Ads.</div>
+          <div style={{ fontSize: 30, color: "#FF8A80" }}>Facebook Ads specialists. 3+ years, almost PKR 10M ad spend managed.</div>
         </div>
       </div>
     ),
