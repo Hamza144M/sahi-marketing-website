@@ -1,0 +1,37 @@
+import Loader from "@/components/Loader";
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import Marquee from "@/components/Marquee";
+import About from "@/components/About";
+import Services from "@/components/Services";
+import CaseStudies from "@/components/CaseStudies";
+import WhyUs from "@/components/WhyUs";
+import Process from "@/components/Process";
+import Testimonials from "@/components/Testimonials";
+import FAQ from "@/components/FAQ";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
+import FloatingActions from "@/components/FloatingActions";
+
+export default function Home() {
+  return (
+    <>
+      <Loader />
+      <Navbar />
+      <main>
+        <Hero />
+        <Marquee />
+        <About />
+        <Services />
+        <CaseStudies />
+        <WhyUs />
+        <Process />
+        <Testimonials />
+        <FAQ />
+        <Contact />
+      </main>
+      <Footer />
+      <FloatingActions />
+    </>
+  );
+}
