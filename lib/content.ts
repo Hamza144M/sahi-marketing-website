@@ -78,7 +78,7 @@ export const whyUs = [
   { title: "Professional strategy", body: "Every campaign starts from your service area, prices and capacity, not a template." },
   { title: "Creative ad design", body: "Scroll-stopping images and videos designed for each platform's format." },
   { title: "AI video marketing", body: "Fresh video creatives every month without the cost of a film crew." },
-  { title: "Facebook Ads experts", body: "3+ years focused on Facebook Ads, with almost PKR 10 million in ad spend managed." },
+  { title: "Facebook Ads experts", body: "3+ years focused on Facebook Ads, with PKR 7 million spent on Facebook Ads." },
   { title: "Local business experience", body: "We know the busy seasons, the common questions and what makes local customers book." },
   { title: "Fast support", body: "Message us on WhatsApp and get a reply from the person running your ads." },
   { title: "Transparent communication", body: "Clear weekly reports: what you spent, how many leads came in and what each one cost." },
@@ -213,7 +213,7 @@ export const faqs = [
   },
   {
     q: "Do you manage Facebook Ads?",
-    a: "Yes, it's our main specialty. We handle the full setup: strategy, targeting, ad creatives, copy, tracking, daily monitoring and weekly reports. In 3+ years we've managed almost PKR 10 million in ad spend.",
+    a: "Yes, it's our main specialty. We handle the full setup: strategy, targeting, ad creatives, copy, tracking, daily monitoring and weekly reports. In 3+ years we've spent PKR 7 million on Facebook Ads for our clients.",
   },
   {
     q: "Can you create AI videos?",

@@ -147,7 +147,7 @@ export default function Hero() {
           </div>
           <dl className="mt-12 flex flex-wrap gap-x-10 gap-y-5 border-t border-white/10 pt-7">
             {[
-              ["≈ PKR 10M", "ad spend managed"],
+              ["PKR 7M", "spent on Facebook Ads"],
               ["3+ years", "Facebook Ads experience"],
               ["10", "marketing services"],
             ].map(([v, l]) => (

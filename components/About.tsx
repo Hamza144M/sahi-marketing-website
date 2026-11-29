@@ -4,7 +4,7 @@ import Counter from "./Counter";
 
 const highlights = [
   { icon: Timer, value: <Counter to={3} suffix="+" />, label: "Years of experience" },
-  { icon: Target, value: <Counter to={10} prefix="≈PKR " suffix="M" />, label: "Ad spend managed (almost PKR 10 million)" },
+  { icon: Target, value: <Counter to={7} prefix="PKR " suffix="M" />, label: "Spent on Facebook Ads" },
   { icon: BadgeCheck, value: "Facebook Ads", label: "Specialist agency" },
   { icon: Store, value: "Local", label: "Service business experts" },
 ];
