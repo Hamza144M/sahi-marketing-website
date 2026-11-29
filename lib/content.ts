@@ -93,20 +93,66 @@ export const process = [
   { title: "Lead generation", body: "Enquiries arrive on WhatsApp. We optimise weekly to bring the cost down." },
 ];
 
-// Real results from the client's Meta Ads Manager (screenshot in /public/results).
-export const caseStudy = {
-  client: "Aircon service business",
-  location: "Johor Bahru, Malaysia",
-  channel: "Facebook Ads: messaging campaigns",
-  summary:
-    "Two engagement campaigns sending people straight into a chat with the business. Every result is a real customer conversation started on WhatsApp or Messenger.",
-  campaigns: [
-    { name: "Aircone Ads Dec 25", conversations: 925, costPerResult: "RM6.99", spent: "RM6.46K" },
-    { name: "Feb 25", conversations: 858, costPerResult: "RM5.01", spent: "RM4.30K" },
-  ],
-  totals: { conversations: 1783, spent: "RM10.7K+", avgCost: "about RM6" },
-  screenshot: "/results/aircon-jb-ads-manager.webp",
+// Real results from clients' Meta Ads Manager (screenshots in /public/results).
+export type CaseStudy = {
+  client: string;
+  location: string;
+  channel: string;
+  summary: string;
+  headline: { value: string; unit?: string; count?: number; label: string }[];
+  campaigns?: { name: string; conversations: number; detail: string }[];
+  extra?: { value: string; label: string }[];
+  screenshot: { src: string; width: number; height: number; alt: string; caption: string };
 };
+
+export const caseStudies: CaseStudy[] = [
+  {
+    client: "Aircon service business",
+    location: "Johor Bahru, Malaysia",
+    channel: "Facebook messaging ads",
+    summary:
+      "Two engagement campaigns sending people straight into a chat with the business. Every result is a real customer conversation started on WhatsApp or Messenger.",
+    headline: [
+      { value: "1,783", count: 1783, label: "Conversations" },
+      { unit: "RM", value: "10.7K+", label: "Ad spend" },
+      { unit: "~RM", value: "6", label: "Avg. cost per conversation" },
+    ],
+    campaigns: [
+      { name: "Aircone Ads Dec 25", conversations: 925, detail: "RM6.99 each, RM6.46K spent" },
+      { name: "Feb 25", conversations: 858, detail: "RM5.01 each, RM4.30K spent" },
+    ],
+    screenshot: {
+      src: "/results/aircon-jb-ads-manager.webp",
+      width: 664,
+      height: 524,
+      alt: "Meta Ads Manager screenshot: Aircone Ads Dec 25 with 925 messaging conversations at MYR6.99 each, and Feb 25 with 858 conversations at MYR5.01 each",
+      caption: "Client's Meta Ads Manager, both campaigns active.",
+    },
+  },
+  {
+    client: "Marketing business",
+    location: "Dubai (UAE) and Saudi Arabia",
+    channel: "WhatsApp lead ads",
+    summary:
+      "A click-to-WhatsApp campaign reaching business owners across the UAE and Saudi Arabia, bringing thousands of new enquiries straight into the client's WhatsApp.",
+    headline: [
+      { value: "7,361", count: 7361, label: "WhatsApp conversations" },
+      { unit: "PKR", value: "345.6K", label: "Ad spend" },
+      { unit: "PKR", value: "46.95", label: "Cost per conversation" },
+    ],
+    extra: [
+      { value: "584,947", label: "People reached" },
+      { value: "1,182,633", label: "Impressions" },
+    ],
+    screenshot: {
+      src: "/results/marketing-uae-ksa-ads-manager.webp",
+      width: 664,
+      height: 592,
+      alt: "Meta Ads Manager screenshot: 7,361 messaging conversations started at PKR46.95 each, PKR345,581.21 spent, 584,947 reach and 1,182,633 impressions",
+      caption: "Client's Meta Ads Manager, lifetime results for the campaign.",
+    },
+  },
+];
 
 // SAMPLE CONTENT: replace with real client reviews (and photos in /public/clients) before launch.
 export const testimonials = [
@@ -139,7 +185,7 @@ export const faqs = [
   },
   {
     q: "Do you work internationally?",
-    a: "Yes. We work remotely with businesses in Malaysia and other countries. Everything runs through WhatsApp, video calls and shared reports, so location is never a problem.",
+    a: "Yes. We run campaigns for clients in Malaysia, the UAE (Dubai) and Saudi Arabia, and work remotely with businesses anywhere. Everything runs through WhatsApp, video calls and shared reports, so location is never a problem.",
   },
   {
     q: "Do you manage Facebook Ads?",
