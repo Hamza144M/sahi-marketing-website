@@ -209,6 +209,15 @@ export const testimonials: { name: string; date: string; quote: string; initials
   },
 ];
 
+export const clients = [
+  { name: "Aircond Master", logo: "/clients/aircond-master.webp" },
+  { name: "QHC Aircond & Electrical", logo: "/clients/qhc-aircond-electrical.webp" },
+  { name: "Eco AirCon Cool", logo: "/clients/eco-aircon-cool.webp" },
+  { name: "Karachi King Clinic", logo: "/clients/karachi-king-clinic.webp" },
+  { name: "Skin Glow Aesthetics", logo: "/clients/skin-glow-aesthetics.webp" },
+  { name: "Career Mentors", logo: "/clients/career-mentors.webp" },
+];
+
 export const faqs = [
   {
     q: "How long before results?",
