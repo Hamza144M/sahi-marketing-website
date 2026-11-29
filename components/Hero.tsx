@@ -138,8 +138,8 @@ export default function Hero() {
             Helping businesses generate more customers through Facebook Ads, Instagram Ads, YouTube Ads, TikTok Ads, AI video marketing and lead generation.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <a href={waLink("Hi SAHI Marketing, I'd like to book a free consultation.")} target="_blank" rel="noopener noreferrer" className="btn-primary">
-              <MessageCircle className="h-5 w-5" /> Get free consultation
+            <a href="#book" className="btn-primary">
+              <MessageCircle className="h-5 w-5" /> Book free consultation
             </a>
             <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn-ghost">
               <WhatsappIcon className="h-5 w-5 text-[#25D366]" /> Chat on WhatsApp

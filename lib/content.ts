@@ -5,6 +5,7 @@ export const navLinks = [
   { href: "#why-us", label: "Why us" },
   { href: "#reviews", label: "Testimonials" },
   { href: "#faq", label: "FAQ" },
+  { href: "#book", label: "Book meeting" },
   { href: "#contact", label: "Contact" },
 ];
 
