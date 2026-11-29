@@ -214,7 +214,7 @@ export const clients: { name: string; logo: string; url?: string }[] = [
   { name: "QHC Aircond & Electrical", logo: "/clients/qhc-aircond-electrical.webp", url: "https://www.facebook.com/profile.php?id=61590520598936" },
   { name: "Eco AirCon Cool", logo: "/clients/eco-aircon-cool.webp", url: "https://www.facebook.com/EcoAirConCool" },
   { name: "Karachi King Clinic", logo: "/clients/karachi-king-clinic.webp" },
-  { name: "Skin Glow Aesthetics", logo: "/clients/skin-glow-aesthetics.webp" },
+  { name: "Skin Glow Aesthetics", logo: "/clients/skin-glow-aesthetics.webp", url: "https://www.facebook.com/SkinGlowAesthetic" },
   { name: "Career Mentors", logo: "/clients/career-mentors.webp" },
 ];
 
