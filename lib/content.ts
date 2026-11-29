@@ -152,6 +152,30 @@ export const caseStudies: CaseStudy[] = [
       caption: "Client's Meta Ads Manager, lifetime results for the campaign.",
     },
   },
+  {
+    client: "Doctor at a family hospital",
+    location: "One target city",
+    channel: "WhatsApp lead ads",
+    summary:
+      "A local campaign on a small daily budget, focused on one city so every chat came from someone close enough to book an appointment.",
+    headline: [
+      { value: "1,296", count: 1296, label: "WhatsApp conversations" },
+      { unit: "PKR", value: "12.1K", label: "Ad spend" },
+      { unit: "PKR", value: "9.37", label: "Cost per conversation" },
+    ],
+    extra: [
+      { value: "52,951", label: "People reached" },
+      { value: "83,192", label: "Impressions" },
+      { value: "Rs500", label: "Daily budget (PKR)" },
+    ],
+    screenshot: {
+      src: "/results/doctor-city-ads-manager.webp",
+      width: 664,
+      height: 554,
+      alt: "Meta Ads Manager screenshot: 1,296 messaging conversations started at PKR9.37 each, PKR12,142.11 spent on a Rs500 daily budget, 52,951 reach and 83,192 impressions",
+      caption: "Client's Meta Ads Manager, lifetime results for the campaign.",
+    },
+  },
 ];
 
 // SAMPLE CONTENT: replace with real client reviews (and photos in /public/clients) before launch.

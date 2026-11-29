@@ -49,7 +49,7 @@ function Study({ c, flip }: { c: CaseStudy; flip: boolean }) {
             )}
 
             {c.extra && (
-              <dl className="mt-7 grid grid-cols-2 gap-4">
+              <dl className={`mt-7 grid gap-4 ${c.extra.length === 3 ? "grid-cols-2 sm:grid-cols-3" : "grid-cols-2"}`}>
                 {c.extra.map((e) => (
                   <div key={e.label} className="rounded-2xl border border-white/[0.07] bg-white/[0.03] p-4">
                     <dd className="font-display text-2xl font-semibold">{e.value}</dd>
@@ -83,10 +83,10 @@ export default function CaseStudies() {
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <Reveal className="max-w-2xl">
             <p className="kicker">Case studies</p>
-            <h2 className="h2 mt-5">Over 9,000 customer conversations from our campaigns</h2>
+            <h2 className="h2 mt-5">Over 10,000 customer conversations from our campaigns</h2>
           </Reveal>
           <Reveal delay={100}>
-            <p className="lead max-w-sm">Real numbers from our clients&apos; Meta Ads Manager, in Malaysia and the Middle East. Not estimates.</p>
+            <p className="lead max-w-sm">Real numbers from our clients&apos; Meta Ads Manager, across Malaysia, the Middle East and more. Not estimates.</p>
           </Reveal>
         </div>
 
