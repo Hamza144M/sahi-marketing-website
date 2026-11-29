@@ -1,0 +1,13 @@
+# Netlify settings: builds the site as fast static files.
+[build]
+  command = "npm run export"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Long cache for fingerprinted assets (faster repeat visits)
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
