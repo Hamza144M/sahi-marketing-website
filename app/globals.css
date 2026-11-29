@@ -94,3 +94,31 @@
 @keyframes fadeIn { to { opacity: 1; } }
 @keyframes heroIn { from { opacity: 0; transform: translateY(30px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
 @keyframes draw { to { stroke-dashoffset: 0; } }
+
+/* ---------- Hero entrance ---------- */
+.hero-line { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+.hero-line > span { display: inline-block; animation: lineUp 1s cubic-bezier(.16,1,.3,1) both; animation-delay: 1.25s; }
+@keyframes lineUp { from { transform: translateY(105%) rotate(2deg); opacity: 0; } to { transform: none; opacity: 1; } }
+.hero-step { animation: stepIn .9s cubic-bezier(.16,1,.3,1) both; animation-delay: 1.1s; }
+@keyframes stepIn { from { opacity: 0; transform: translateY(18px); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+.shimmer {
+  background-image: linear-gradient(110deg, transparent 42%, rgba(255,255,255,0.8) 50%, transparent 58%), linear-gradient(100deg, #fff 0%, #FF8A80 22%, #FF3B2F 48%, #F70504 100%);
+  background-size: 250% 100%, 100% 100%; background-repeat: no-repeat;
+  animation: lineUp 1s cubic-bezier(.16,1,.3,1) both, shine 5.5s ease-in-out infinite;
+}
+@keyframes shine { 0% { background-position: 160% 0, 0 0; } 55%, 100% { background-position: -60% 0, 0 0; } }
+.aurora-a { animation: auroraA 16s ease-in-out infinite alternate; }
+.aurora-b { animation: auroraB 20s ease-in-out infinite alternate; }
+@keyframes auroraA { to { transform: translate(-12%, 18%) scale(1.15); } }
+@keyframes auroraB { to { transform: translate(18%, -14%) scale(1.2); } }
+.hero-grid { animation: gridPan 30s linear infinite; }
+@keyframes gridPan { to { background-position: 64px 64px, 64px 64px; } }
+.hero-beam {
+  background: linear-gradient(100deg, transparent 0%, rgba(255,59,47,0.10) 45%, rgba(255,255,255,0.07) 50%, rgba(255,59,47,0.10) 55%, transparent 100%);
+  transform: skewX(-18deg); animation: beam 2.2s 1.1s cubic-bezier(.6,.1,.2,1) both;
+}
+@keyframes beam { from { transform: translateX(0) skewX(-18deg); opacity: 1; } to { transform: translateX(450%) skewX(-18deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-line > span, .hero-step, .shimmer { opacity: 1 !important; transform: none !important; filter: none !important; }
+  .hero-beam { display: none; }
+}

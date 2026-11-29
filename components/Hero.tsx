@@ -1,6 +1,8 @@
 import { MessageCircle, TrendingUp, Users, Wallet, Sparkles } from "lucide-react";
 import { FacebookIcon, InstagramIcon, TiktokIcon, WhatsappIcon, YoutubeIcon } from "./icons";
 import { waLink } from "@/lib/site";
+import Counter from "./Counter";
+import Tilt from "./Tilt";
 
 const chartPts = [8, 14, 12, 22, 19, 30, 34, 31, 44, 48, 58, 63, 72, 80];
 
@@ -42,9 +44,9 @@ function Dashboard() {
 
         <div className="mt-5 grid grid-cols-3 gap-2.5">
           {[
-            { icon: Users, label: "Conversations", value: "925" },
-            { icon: Wallet, label: "Cost / result", value: "RM6.99" },
-            { icon: TrendingUp, label: "Spent", value: "RM6.46K" },
+            { icon: Users, label: "Conversations", value: <Counter to={925} delay={1600} /> },
+            { icon: Wallet, label: "Cost / result", value: <Counter to={6.99} decimals={2} prefix="RM" delay={1600} /> },
+            { icon: TrendingUp, label: "Spent", value: <Counter to={6.46} decimals={2} prefix="RM" suffix="K" delay={1600} /> },
           ].map((m) => (
             <div key={m.label} className="rounded-2xl border border-white/[0.07] bg-white/[0.03] p-3">
               <m.icon className="h-4 w-4 text-red-ember" />
@@ -121,23 +123,26 @@ function Dashboard() {
 export default function Hero() {
   return (
     <section id="home" className="noise relative overflow-hidden pb-24 pt-36 md:pb-32 md:pt-44">
-      <div className="grid-bg pointer-events-none absolute inset-0" />
-      <div className="pointer-events-none absolute -top-40 right-[-10%] h-[620px] w-[620px] rounded-full bg-red/25 blur-[140px]" />
-      <div className="pointer-events-none absolute bottom-[-20%] left-[-15%] h-[480px] w-[480px] rounded-full bg-red-deep/40 blur-[140px]" />
+      <div className="grid-bg hero-grid pointer-events-none absolute inset-0" />
+      <div className="aurora-a pointer-events-none absolute -top-40 right-[-10%] h-[620px] w-[620px] rounded-full bg-red/25 blur-[140px]" />
+      <div className="aurora-b pointer-events-none absolute bottom-[-20%] left-[-15%] h-[480px] w-[480px] rounded-full bg-red-deep/40 blur-[140px]" />
+      <div aria-hidden className="hero-beam pointer-events-none absolute inset-y-0 -left-1/3 w-1/3" />
 
       <div className="container relative grid items-center gap-16 lg:grid-cols-[1.05fr_1fr] lg:gap-10">
-        <div className="[animation:heroIn_1s_1.2s_both]">
-          <p className="glass inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm text-white/80">
+        <div>
+          <p className="hero-step glass inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm text-white/80">
             <Sparkles className="h-4 w-4 text-red-ember" />
             Facebook Ads specialists for growing businesses
           </p>
           <h1 className="mt-7 text-[2.9rem] font-bold leading-[0.98] sm:text-6xl md:text-7xl xl:text-[5.4rem]" style={{ fontVariationSettings: '"wdth" 85' }}>
-            <span className="red-text">Grow your business</span> with powerful digital marketing
+            <span className="hero-line"><span className="red-text shimmer" style={{ animationDelay: "1.25s, 2.6s" }}>Grow your business</span></span>{" "}
+            <span className="hero-line"><span style={{ animationDelay: "1.38s" }}>with powerful</span></span>{" "}
+            <span className="hero-line"><span style={{ animationDelay: "1.51s" }}>digital marketing</span></span>
           </h1>
-          <p className="lead mt-7 max-w-[34rem]">
+          <p className="hero-step lead mt-7 max-w-[34rem]" style={{ animationDelay: "1.75s" }}>
             Helping businesses generate more customers through Facebook Ads, Instagram Ads, YouTube Ads, TikTok Ads, AI video marketing and lead generation.
           </p>
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+          <div className="hero-step mt-9 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "1.9s" }}>
             <a href="#book" className="btn-primary">
               <MessageCircle className="h-5 w-5" /> Book free consultation
             </a>
@@ -145,23 +150,12 @@ export default function Hero() {
               <WhatsappIcon className="h-5 w-5 text-[#25D366]" /> Chat on WhatsApp
             </a>
           </div>
-          <dl className="mt-12 flex flex-wrap gap-x-10 gap-y-5 border-t border-white/10 pt-7">
-            {[
-              ["≈ PKR 10M", "ad spend managed"],
-              ["3+ years", "Facebook Ads experience"],
-              ["10", "marketing services"],
-            ].map(([v, l]) => (
-              <div key={l}>
-                <dt className="sr-only">{l}</dt>
-                <dd className="font-display text-2xl font-semibold">{v}</dd>
-                <dd className="text-sm text-white/50">{l}</dd>
-              </div>
-            ))}
-          </dl>
         </div>
 
-        <div className="[animation:heroIn_1.1s_1.45s_both]">
-          <Dashboard />
+        <div className="[animation:heroIn_1.2s_1.6s_both]">
+          <Tilt>
+            <Dashboard />
+          </Tilt>
         </div>
       </div>
     </section>
