@@ -44,9 +44,9 @@ function Dashboard() {
 
         <div className="mt-5 grid grid-cols-3 gap-2.5">
           {[
-            { icon: Users, label: "Conversations", value: <Counter to={925} delay={1600} /> },
-            { icon: Wallet, label: "Cost / result", value: <Counter to={6.99} decimals={2} prefix="RM" delay={1600} /> },
-            { icon: TrendingUp, label: "Spent", value: <Counter to={6.46} decimals={2} prefix="RM" suffix="K" delay={1600} /> },
+            { icon: Users, label: "Conversations", value: <Counter to={925} delay={900} /> },
+            { icon: Wallet, label: "Cost / result", value: <Counter to={6.99} decimals={2} prefix="RM" delay={900} /> },
+            { icon: TrendingUp, label: "Spent", value: <Counter to={6.46} decimals={2} prefix="RM" suffix="K" delay={900} /> },
           ].map((m) => (
             <div key={m.label} className="rounded-2xl border border-white/[0.07] bg-white/[0.03] p-3">
               <m.icon className="h-4 w-4 text-red-ember" />
@@ -76,13 +76,13 @@ function Dashboard() {
             {[0.25, 0.5, 0.75].map((g) => (
               <line key={g} x1="0" x2="520" y1={170 * g} y2={170 * g} stroke="rgba(255,255,255,0.06)" />
             ))}
-            <path d={`${line} L520 170 L0 170 Z`} fill="url(#fill)" className="opacity-0 [animation:fadeIn_1s_2s_forwards]" />
+            <path d={`${line} L520 170 L0 170 Z`} fill="url(#fill)" className="opacity-0 [animation:fadeIn_1s_1.4s_forwards]" />
             <path d={line} fill="none" stroke="url(#stroke)" strokeWidth="3.5" strokeLinecap="round" className="chart-line" />
-            <circle cx="520" cy={170 - (80 / 90) * 170} r="6" fill="#FF3B2F" className="opacity-0 [animation:fadeIn_.4s_3.2s_forwards]" />
+            <circle cx="520" cy={170 - (80 / 90) * 170} r="6" fill="#FF3B2F" className="opacity-0 [animation:fadeIn_.4s_2.6s_forwards]" />
           </svg>
         </div>
 
-        <p className="mt-3 text-[11px] text-white/35">Real campaign figures from Meta Ads Manager. Chart shape is illustrative.</p>
+        <p className="mt-3 text-[11px] text-white/55">Real campaign figures from Meta Ads Manager. Chart shape is illustrative.</p>
       </div>
 
       {/* Lead notifications */}
@@ -135,14 +135,14 @@ export default function Hero() {
             Facebook Ads specialists for growing businesses
           </p>
           <h1 className="mt-7 text-[2.9rem] font-bold leading-[0.98] sm:text-6xl md:text-7xl xl:text-[5.4rem]" style={{ fontVariationSettings: '"wdth" 85' }}>
-            <span className="hero-line"><span className="red-text shimmer" style={{ animationDelay: "1.25s, 2.6s" }}>Grow your business</span></span>{" "}
-            <span className="hero-line"><span style={{ animationDelay: "1.38s" }}>with powerful</span></span>{" "}
-            <span className="hero-line"><span style={{ animationDelay: "1.51s" }}>digital marketing</span></span>
+            <span className="hero-line"><span className="red-text shimmer" style={{ animationDelay: "0.3s, 2s" }}>Grow your business</span></span>{" "}
+            <span className="hero-line"><span style={{ animationDelay: "0.4s" }}>with powerful</span></span>{" "}
+            <span className="hero-line"><span style={{ animationDelay: "0.5s" }}>digital marketing</span></span>
           </h1>
-          <p className="hero-step lead mt-7 max-w-[34rem]" style={{ animationDelay: "1.75s" }}>
+          <p className="hero-step lead mt-7 max-w-[34rem]" style={{ animationDelay: "0.65s" }}>
             Helping businesses generate more customers through Facebook Ads, Instagram Ads, YouTube Ads, TikTok Ads, AI video marketing and lead generation.
           </p>
-          <div className="hero-step mt-9 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "1.9s" }}>
+          <div className="hero-step mt-9 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "0.75s" }}>
             <a href="#book" className="btn-primary">
               <MessageCircle className="h-5 w-5" /> Book free consultation
             </a>
@@ -152,7 +152,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="[animation:heroIn_1.2s_1.6s_both]">
+        <div className="[animation:heroIn_1s_0.5s_both]">
           <Tilt>
             <Dashboard />
           </Tilt>

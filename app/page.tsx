@@ -18,7 +18,7 @@ export default function Home() {
     <>
       <Loader />
       <Navbar />
-      <main>
+      <main id="main">
         <Hero />
         <Marquee />
         <Clients />

@@ -8,13 +8,17 @@ import { services } from "@/lib/content";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "SAHI MARKETING AGENCY | Facebook Ads & Digital Marketing Agency",
+    default: "Facebook Ads Agency & Digital Marketing | SAHI Marketing Agency",
     template: "%s | SAHI MARKETING AGENCY",
   },
   description: site.description,
   keywords: [
-    "Facebook Ads Malaysia",
     "Facebook Ads agency",
+    "Facebook Ads Malaysia",
+    "Facebook Ads Pakistan",
+    "Facebook Ads Dubai",
+    "WhatsApp lead ads",
+    "aircon marketing Malaysia",
     "local business marketing",
     "digital marketing agency",
     "Instagram Ads",
@@ -24,19 +28,24 @@ export const metadata: Metadata = {
     "lead generation Malaysia",
     "social media marketing",
   ],
+  applicationName: site.name,
   authors: [{ name: site.name }],
+  creator: site.name,
+  publisher: site.name,
+  category: "marketing",
+  verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION },
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "/",
     siteName: site.name,
-    title: "SAHI MARKETING AGENCY | Grow your business with powerful digital marketing",
+    title: "SAHI Marketing Agency | Facebook Ads that bring WhatsApp leads",
     description: site.description,
-    locale: "en_MY",
+    locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "SAHI MARKETING AGENCY",
+    title: "SAHI Marketing Agency | Facebook Ads that bring WhatsApp leads",
     description: site.description,
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
@@ -62,7 +71,8 @@ const jsonLd = {
       description: site.description,
       telephone: site.whatsappDisplay,
       sameAs: [site.facebook, site.instagram],
-      areaServed: [{ "@type": "Country", name: "Malaysia" }, "Worldwide"],
+      areaServed: ["Malaysia", "Pakistan", "United Arab Emirates", "Saudi Arabia"].map((name) => ({ "@type": "Country", name })),
+      slogan: "Connecting clients with creativity",
       knowsAbout: services.map((s) => s.title),
       contactPoint: {
         "@type": "ContactPoint",
@@ -84,6 +94,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
+        <a href="#main" className="skip-link btn-primary !py-2 text-sm">Skip to content</a>
         {children}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </body>

@@ -22,7 +22,7 @@ export default function About() {
             SAHI MARKETING AGENCY is a professional digital marketing agency helping businesses win more customers through paid advertising and AI-powered marketing.
           </p>
           <p className="lead">
-            We specialise in Facebook Ads for small businesses and local service companies. We know what makes a customer stop scrolling and send a message, and we build every campaign around that moment.
+            We are a Facebook Ads agency for small businesses and local service companies, running campaigns for clients in Malaysia, the UAE, Saudi Arabia and Pakistan. We know what makes a customer stop scrolling and send a message, and we build every campaign around that moment.
           </p>
         </Reveal>
       </div>

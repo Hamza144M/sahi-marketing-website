@@ -87,7 +87,7 @@ export default function Contact() {
                 <button type="submit" className="btn-primary mt-6 w-full !py-4">
                   <Send className="h-5 w-5" /> Send via WhatsApp
                 </button>
-                <p className="mt-3 text-center text-xs text-white/40">Your details open in WhatsApp, ready to send. Nothing is stored on this site.</p>
+                <p className="mt-3 text-center text-xs text-white/55">Your details open in WhatsApp, ready to send. Nothing is stored on this site.</p>
               </form>
             </Reveal>
           </div>

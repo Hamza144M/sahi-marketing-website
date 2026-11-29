@@ -40,7 +40,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="mt-14 flex flex-col justify-between gap-3 border-t border-white/10 pt-7 text-sm text-white/40 md:flex-row">
+        <div className="mt-14 flex flex-col justify-between gap-3 border-t border-white/10 pt-7 text-sm text-white/55 md:flex-row">
           <p>&copy; {new Date().getFullYear()} SAHI MARKETING AGENCY. All rights reserved.</p>
           <p>Facebook Ads and digital marketing specialists</p>
         </div>

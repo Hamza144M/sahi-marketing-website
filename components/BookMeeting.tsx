@@ -184,9 +184,9 @@ export default function BookMeeting() {
               {/* Details */}
               <div className="mt-6 grid gap-3 sm:grid-cols-2">
                 <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name *" aria-label="Your name" autoComplete="name"
-                  className="rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3.5 text-base text-white outline-none placeholder:text-white/40 focus:border-red/60 focus:ring-4 focus:ring-red/15" />
+                  className="rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3.5 text-base text-white outline-none placeholder:text-white/55 focus:border-red/60 focus:ring-4 focus:ring-red/15" />
                 <input value={business} onChange={(e) => setBusiness(e.target.value)} placeholder="Business name" aria-label="Business name" autoComplete="organization"
-                  className="rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3.5 text-base text-white outline-none placeholder:text-white/40 focus:border-red/60 focus:ring-4 focus:ring-red/15" />
+                  className="rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3.5 text-base text-white outline-none placeholder:text-white/55 focus:border-red/60 focus:ring-4 focus:ring-red/15" />
               </div>
 
               {/* Summary */}

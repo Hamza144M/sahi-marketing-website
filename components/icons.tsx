@@ -26,6 +26,8 @@ export function Logo({ className = "h-12", full = false }: { className?: string;
       width={full ? 490 : 490}
       height={full ? 288 : 262}
       className={`w-auto ${className}`}
+      fetchPriority={full ? "auto" : "high"}
+      decoding="async"
     />
   );
 }

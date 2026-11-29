@@ -4,7 +4,7 @@ export const site = {
   // Set NEXT_PUBLIC_SITE_URL to your real domain before launch (used for SEO, sitemap, Open Graph).
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sahimarketing.netlify.app",
   description:
-    "Facebook Ads specialists for small and local businesses. SAHI MARKETING AGENCY runs Facebook, Instagram, YouTube and TikTok ads, AI video and lead generation that brings in WhatsApp enquiries.",
+    "Facebook Ads agency for local businesses. Facebook, Instagram, TikTok & YouTube ads that bring WhatsApp leads in Malaysia, UAE, Saudi Arabia & Pakistan.",
   whatsappDisplay: "+92 342 6990105",
   whatsappNumber: "923426990105",
   facebook: "https://www.facebook.com/sahimarketing?mibextid=ZbWKwL",
