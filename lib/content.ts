@@ -211,7 +211,7 @@ export const testimonials: { name: string; date: string; quote: string; initials
 
 export const clients: { name: string; logo: string; url?: string }[] = [
   { name: "Aircond Master", logo: "/clients/aircond-master.webp", url: "https://www.facebook.com/profile.php?id=61576134599943" },
-  { name: "QHC Aircond & Electrical", logo: "/clients/qhc-aircond-electrical.webp" },
+  { name: "QHC Aircond & Electrical", logo: "/clients/qhc-aircond-electrical.webp", url: "https://www.facebook.com/profile.php?id=61590520598936" },
   { name: "Eco AirCon Cool", logo: "/clients/eco-aircon-cool.webp" },
   { name: "Karachi King Clinic", logo: "/clients/karachi-king-clinic.webp" },
   { name: "Skin Glow Aesthetics", logo: "/clients/skin-glow-aesthetics.webp" },
