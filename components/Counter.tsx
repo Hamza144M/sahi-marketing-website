@@ -1,28 +1,34 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 
-export default function Counter({ to, prefix = "", suffix = "", duration = 1800, decimals = 0, delay = 0 }: { to: number; prefix?: string; suffix?: string; duration?: number; decimals?: number; delay?: number }) {
+/**
+ * Animated number. The real value is in the HTML from the start (good for Google and
+ * for visitors without JavaScript); the count-up only plays once the number scrolls into view.
+ */
+export default function Counter({
+  to, prefix = "", suffix = "", duration = 1800, decimals = 0, delay = 0,
+}: { to: number; prefix?: string; suffix?: string; duration?: number; decimals?: number; delay?: number }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const [val, setVal] = useState(0);
+  const [val, setVal] = useState(to);
   useEffect(() => {
     const el = ref.current;
-    if (!el) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    setVal(0);
+    let raf = 0;
     const io = new IntersectionObserver(([e]) => {
       if (!e.isIntersecting) return;
       io.disconnect();
-      if (reduce) return setVal(to);
       const start = performance.now() + delay;
+      const f = 10 ** decimals;
       const tick = (t: number) => {
         const p = Math.max(0, Math.min((t - start) / duration, 1));
-        const f = 10 ** decimals;
         setVal(Math.round(to * (1 - Math.pow(1 - p, 4)) * f) / f);
-        if (p < 1) requestAnimationFrame(tick);
+        if (p < 1) raf = requestAnimationFrame(tick);
       };
-      requestAnimationFrame(tick);
+      raf = requestAnimationFrame(tick);
     }, { threshold: 0.4 });
     io.observe(el);
-    return () => io.disconnect();
+    return () => { io.disconnect(); cancelAnimationFrame(raf); };
   }, [to, duration, decimals, delay]);
   return (
     <span ref={ref} className="tabular-nums">
