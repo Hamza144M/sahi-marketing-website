@@ -1,4 +1,4 @@
-const items = ["Facebook Ads", "Instagram Ads", "YouTube Ads", "TikTok Ads", "AI Video", "Lead Generation", "Page Growth", "Video Marketing", "Social Media"];
+const items = ["Facebook Ads", "Instagram Ads", "YouTube Ads", "TikTok Ads", "AI Video", "Lead Generation", "Page Growth", "Video Marketing", "Social Media", "Website Design", "Google Business Profile"];
 
 export default function Marquee() {
   return (

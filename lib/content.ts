@@ -19,7 +19,10 @@ export type ServiceIcon =
   | "ai"
   | "video"
   | "leads"
-  | "social";
+  | "social"
+  | "manage"
+  | "web"
+  | "gmb";
 
 export const services: { title: string; icon: ServiceIcon; body: string; featured?: boolean }[] = [
   {
@@ -71,7 +74,22 @@ export const services: { title: string; icon: ServiceIcon; body: string; feature
   {
     title: "Social Media Marketing",
     icon: "social",
-    body: "Monthly content and community management across Facebook, Instagram and TikTok, handled for you.",
+    body: "A growth plan for your brand across Facebook, Instagram and TikTok: content ideas, campaigns and offers that build a following that buys.",
+  },
+  {
+    title: "Social Media Management",
+    icon: "manage",
+    body: "We run your pages for you: a monthly content calendar, designed posts, regular publishing and quick replies to comments and messages.",
+  },
+  {
+    title: "Website Designing",
+    icon: "web",
+    body: "Fast, mobile-friendly websites that look professional, load quickly and turn visitors into WhatsApp enquiries, ready for Google.",
+  },
+  {
+    title: "GMB Listing",
+    icon: "gmb",
+    body: "Google Business Profile setup and optimisation so you show up on Google Maps and local search, with photos, services and reviews in place.",
   },
 ];
 

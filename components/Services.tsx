@@ -1,4 +1,4 @@
-import { Bot, Clapperboard, Heart, Megaphone, Rocket, Target } from "lucide-react";
+import { Bot, CalendarCheck, Clapperboard, Heart, MapPin, Megaphone, MonitorSmartphone, Rocket, Target } from "lucide-react";
 import type { ReactNode } from "react";
 import Reveal from "./Reveal";
 import Spotlight from "./Spotlight";
@@ -17,6 +17,9 @@ const icons: Record<ServiceIcon, ReactNode> = {
   video: <Clapperboard className="h-6 w-6" />,
   leads: <Target className="h-6 w-6" />,
   social: <Megaphone className="h-6 w-6" />,
+  manage: <CalendarCheck className="h-6 w-6" />,
+  web: <MonitorSmartphone className="h-6 w-6" />,
+  gmb: <MapPin className="h-6 w-6" />,
 };
 
 export default function Services() {
@@ -53,7 +56,7 @@ export default function Services() {
             <Reveal
               key={s.title}
               delay={(i % 3) * 80}
-              className={s.icon === "ai" || s.icon === "leads" ? "lg:col-span-2" : s.icon === "social" ? "md:col-span-2 lg:col-span-1" : ""}
+              className={s.icon === "ai" || s.icon === "leads" ? "lg:col-span-2" : ""}
             >
               <Spotlight className="glass group h-full rounded-[28px] p-7 transition duration-500 hover:-translate-y-1 hover:border-white/20">
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-white/[0.06] text-red-ember transition duration-500 group-hover:bg-red group-hover:text-white">
