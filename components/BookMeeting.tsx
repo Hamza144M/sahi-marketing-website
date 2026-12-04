@@ -4,6 +4,7 @@ import { CalendarDays, ChevronLeft, ChevronRight, Clock, Globe, Video } from "lu
 import Reveal from "./Reveal";
 import { WhatsappIcon } from "./icons";
 import { site, waLink } from "@/lib/site";
+import { track } from "@/lib/track";
 
 const cfg = site.booking;
 const HOUR = 3_600_000;
@@ -81,6 +82,7 @@ export default function BookMeeting() {
       `Name: ${name.trim()}`,
       business.trim() && `Business: ${business.trim()}`,
     ].filter(Boolean).join("\n");
+    track("generate_lead", { form: "book_meeting", meeting_type: type });
     window.open(waLink(msg), "_blank", "noopener,noreferrer");
     setSent(true);
   }

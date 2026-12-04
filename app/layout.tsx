@@ -3,6 +3,7 @@ import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/manrope";
 import "./globals.css";
 import { site } from "@/lib/site";
+import Analytics from "@/components/Analytics";
 import { services } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -98,8 +99,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
+        {site.gtmId && (
+          <noscript>
+            <iframe src={`https://www.googletagmanager.com/ns.html?id=${site.gtmId}`} height="0" width="0" style={{ display: "none", visibility: "hidden" }} title="Google Tag Manager" />
+          </noscript>
+        )}
         <a href="#main" className="skip-link btn-primary !py-2 text-sm">Skip to content</a>
         {children}
+        <Analytics />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </body>
     </html>

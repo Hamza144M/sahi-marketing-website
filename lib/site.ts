@@ -9,6 +9,8 @@ export const site = {
   whatsappNumber: "923426990105",
   facebook: "https://www.facebook.com/sahimarketing?mibextid=ZbWKwL",
   instagram: "https://www.instagram.com/sahimarkeringagency/",
+  // Google Tag Manager container (visitor analytics). Set to "" to turn tracking off.
+  gtmId: process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-5DVHNHS6",
   // Free meeting booking. Hours are in your own time zone (Pakistan, UTC+5).
   // Visitors see the slots converted to their local time automatically.
   booking: {

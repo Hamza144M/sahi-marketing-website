@@ -4,6 +4,7 @@ import { Send } from "lucide-react";
 import Reveal from "./Reveal";
 import { FacebookIcon, InstagramIcon, WhatsappIcon } from "./icons";
 import { site, waLink } from "@/lib/site";
+import { track } from "@/lib/track";
 
 const fields = [
   { name: "name", label: "Your name", type: "text", autoComplete: "name", required: true },
@@ -32,6 +33,7 @@ export default function Contact() {
       data.email && `Email: ${data.email}`,
       data.message && `Message: ${data.message}`,
     ].filter(Boolean).join("\n");
+    track("generate_lead", { form: "contact" });
     window.open(waLink(msg), "_blank", "noopener,noreferrer");
     setSent(true);
   }
