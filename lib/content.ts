@@ -124,20 +124,20 @@ export const caseStudies: CaseStudy[] = [
     summary:
       "Two engagement campaigns sending people straight into a chat with the business. Every result is a real customer conversation started on WhatsApp or Messenger.",
     headline: [
-      { value: "1,783", count: 1783, label: "Conversations" },
-      { unit: "RM", value: "10.7K+", label: "Ad spend" },
+      { value: "1,868", count: 1868, label: "Conversations" },
+      { unit: "RM", value: "11.3K", label: "Ad spend" },
       { unit: "~RM", value: "6", label: "Avg. cost per conversation" },
     ],
     campaigns: [
-      { name: "Aircone Ads Dec 25", conversations: 925, detail: "RM6.99 each, RM6.46K spent" },
+      { name: "Aircone Ads Dec 25", conversations: 1010, detail: "RM6.93 each, RM7.00K spent, 116,666 people reached" },
       { name: "Feb 25", conversations: 858, detail: "RM5.01 each, RM4.30K spent" },
     ],
     screenshot: {
-      src: "/results/aircon-jb-ads-manager.webp",
+      src: "/results/aircon-jb-dec-campaign.webp",
       width: 664,
-      height: 524,
-      alt: "Meta Ads Manager screenshot: Aircone Ads Dec 25 with 925 messaging conversations at MYR6.99 each, and Feb 25 with 858 conversations at MYR5.01 each",
-      caption: "Client's Meta Ads Manager, both campaigns active.",
+      height: 632,
+      alt: "Meta Ads Manager screenshot of the Aircone Ads Dec 25 campaign: 1,010 messaging conversations started at MYR6.93 each, MYR7,003.56 spent, 116,666 reach and 375,552 impressions",
+      caption: "Client's Meta Ads Manager: Aircone Ads Dec 25 campaign, lifetime results, still active.",
     },
   },
   {
@@ -185,6 +185,29 @@ export const caseStudies: CaseStudy[] = [
       height: 554,
       alt: "Meta Ads Manager screenshot: 1,296 messaging conversations started at PKR9.37 each, PKR12,142.11 spent on a Rs500 daily budget, 52,951 reach and 83,192 impressions",
       caption: "Client's Meta Ads Manager, lifetime results for the campaign.",
+    },
+  },
+  {
+    client: "Local community Facebook page",
+    location: "Khanewal, Pakistan",
+    channel: "Facebook Page growth",
+    summary:
+      "A page-likes campaign that took a local city page past 100,000 followers, building a large local audience the page can now reach and retarget with every post.",
+    headline: [
+      { value: "100,122", count: 100122, label: "New follows or likes" },
+      { value: "305,534", count: 305534, label: "People reached" },
+      { unit: "PKR", value: "2.98", label: "Cost per link click" },
+    ],
+    extra: [
+      { value: "478,349", label: "Impressions" },
+      { value: "102K", label: "Page followers now" },
+    ],
+    screenshot: {
+      src: "/results/page-growth-100k.webp",
+      width: 1080,
+      height: 1080,
+      alt: "100K follower milestone: the Facebook Page shows 102K likes and 102K followers, and Ads Manager shows 100,122 follows or likes, 305,534 reach, 478,349 impressions and PKR 2.98 cost per link click",
+      caption: "The page reaching 102K followers, with the campaign's Ads Manager results.",
     },
   },
 ];

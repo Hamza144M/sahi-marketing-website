@@ -86,7 +86,7 @@ export default function CaseStudies() {
             <h2 className="h2 mt-5">Over 10,000 customer conversations from our campaigns</h2>
           </Reveal>
           <Reveal delay={100}>
-            <p className="lead max-w-sm">Real numbers from our clients&apos; Meta Ads Manager, across Malaysia, the Middle East and more. Not estimates.</p>
+            <p className="lead max-w-sm">Real numbers from our clients&apos; Meta Ads Manager, across Malaysia, the Middle East and Pakistan, plus a page grown past 100K followers. Not estimates.</p>
           </Reveal>
         </div>
 

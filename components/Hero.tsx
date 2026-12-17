@@ -44,9 +44,9 @@ function Dashboard() {
 
         <div className="mt-5 grid grid-cols-3 gap-2.5">
           {[
-            { icon: Users, label: "Conversations", value: <Counter to={925} delay={900} /> },
-            { icon: Wallet, label: "Cost / result", value: <Counter to={6.99} decimals={2} prefix="RM" delay={900} /> },
-            { icon: TrendingUp, label: "Spent", value: <Counter to={6.46} decimals={2} prefix="RM" suffix="K" delay={900} /> },
+            { icon: Users, label: "Conversations", value: <Counter to={1010} delay={900} /> },
+            { icon: Wallet, label: "Cost / result", value: <Counter to={6.93} decimals={2} prefix="RM" delay={900} /> },
+            { icon: TrendingUp, label: "Spent", value: <Counter to={7.0} decimals={2} prefix="RM" suffix="K" delay={900} /> },
           ].map((m) => (
             <div key={m.label} className="rounded-2xl border border-white/[0.07] bg-white/[0.03] p-3">
               <m.icon className="h-4 w-4 text-red-ember" />
