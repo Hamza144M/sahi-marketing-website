@@ -43,7 +43,7 @@ export const caseStudy = {
       src: "/results/aircon-jb-dec-campaign.webp",
       w: 664,
       h: 632,
-      alt: "Meta Ads Manager: Aircone Ads Dec 25 campaign with 1,010 messaging conversations started at MYR6.93 each and MYR7,003.56 spent",
+      alt: "Meta Ads Manager: Aircon Ads Dec 25 campaign with 1,010 messaging conversations started at MYR6.93 each and MYR7,003.56 spent",
       caption: "December campaign: 1,010 conversations at RM6.93 each",
     },
     {
@@ -103,7 +103,7 @@ export const faqs = [
   { q: "How much ad budget do I need?", a: "Most aircon businesses start with RM30-50 per day. We'll suggest the right budget in your free plan." },
   { q: "How fast will I get enquiries?", a: "Usually within the first few days after the ads go live. Results improve as we test and optimise." },
   { q: "Do I need a website?", a: "No. Our ads send customers straight to your WhatsApp." },
-  { q: "Where is your team based?", a: "We're a remote team and work with clients in Malaysia and the Middle East. Everything is handled on WhatsApp and online." },
+  { q: "Where is your team based?", a: "We're a remote team serving aircon businesses across Malaysia. Everything is handled on WhatsApp and online, so you can reach us anytime." },
   { q: "Is there a contract?", a: "No long contracts. Pay monthly and cancel anytime." },
   { q: "Do you do Google Ads too?", a: "Yes. Google Ads alone is RM1,000/month, or RM2,000/month together with Facebook and Instagram, so you show up when people search 'aircon service near me'." },
 ];

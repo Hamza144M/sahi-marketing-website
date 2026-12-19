@@ -12,6 +12,7 @@ const description =
 export const metadata: Metadata = {
   title: { absolute: title },
   description,
+  keywords: ["Facebook Ads Malaysia", "aircon Facebook Ads", "aircond marketing", "aircon business marketing", "Johor Bahru Facebook Ads", "WhatsApp leads Malaysia"],
   alternates: { canonical: "/aircon" },
   openGraph: { type: "website", url: "/aircon", title, description, locale: "en_MY", siteName: site.name },
   twitter: { card: "summary_large_image", title, description },
@@ -47,7 +48,7 @@ export default function AirconPage() {
       <header className="sticky top-0 z-40 border-b border-[#E3EEF6] bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo-nav-dark.svg" alt="Sahi Marketing Agency" width={490} height={262} className="h-12 w-auto md:h-14" fetchPriority="high" />
+          <img src="/logo-nav-dark.svg" alt="Sahi Marketing Agency logo" width={490} height={262} className="h-12 w-auto md:h-14" fetchPriority="high" />
           <a {...wa} className="lp-cta min-h-[48px] px-5 text-[15px]">
             <WhatsappIcon className="h-5 w-5" /> WhatsApp Us
           </a>
@@ -223,15 +224,16 @@ export default function AirconPage() {
         {/* 9. Testimonial */}
         <section className="py-16 md:py-24">
           <div className="mx-auto max-w-6xl px-5">
-            <h2 className="text-3xl font-extrabold tracking-tight md:text-4xl">What our client says</h2>
+            <h2 className="text-3xl font-extrabold tracking-tight md:text-4xl">What our clients say</h2>
             <figure className="mt-10 max-w-2xl rounded-3xl border border-[#E3EEF6] bg-white p-7 shadow-[0_20px_50px_-30px_rgba(11,31,58,0.45)] md:p-9">
-              <p className="inline-flex items-center gap-2 rounded-full bg-[#EAF3FF] px-3 py-1.5 text-xs font-bold text-[#1A56B8]">
+              <p className="text-sm font-semibold text-[#40566F]">Eco Aircon Cool, Johor Bahru (another aircon client)</p>
+              <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-[#EAF3FF] px-3 py-1.5 text-xs font-bold text-[#1A56B8]">
                 <FacebookIcon className="h-3.5 w-3.5" /> Facebook review
               </p>
               <blockquote className="mt-5 text-xl font-semibold leading-relaxed">&ldquo;{testimonial.quote}&rdquo;</blockquote>
               <figcaption className="mt-6 flex items-center gap-3 border-t border-[#E3EEF6] pt-5">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={testimonial.photo} alt="" width={48} height={48} loading="lazy" className="h-12 w-12 rounded-full object-cover ring-1 ring-[#E3EEF6]" />
+                <img src={testimonial.photo} alt="Eco Aircon Cool logo" width={48} height={48} loading="lazy" className="h-12 w-12 rounded-full object-cover ring-1 ring-[#E3EEF6]" />
                 <span>
                   <span className="block font-bold">{testimonial.name}</span>
                   <a href={site.facebook} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-[#155E86] underline underline-offset-2">
