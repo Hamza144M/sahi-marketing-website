@@ -4,9 +4,24 @@
 export const AIRCON_WA =
   "https://wa.me/923426990105?text=Hi%20Sahi%20Marketing%2C%20I%20want%20a%20free%20Facebook%20ad%20plan%20for%20my%20aircon%20business";
 
-export const pricing = {
-  monthly: "RM1,000",
-};
+export const packages = [
+  {
+    name: "Facebook + Instagram",
+    price: "RM1,000",
+    points: ["Facebook & Instagram ads", "Click-to-WhatsApp campaigns", "Ad designs & short videos", "Weekly report"],
+  },
+  {
+    name: "Facebook + Instagram + Google",
+    price: "RM2,000",
+    featured: true,
+    points: ["Everything in Facebook + Instagram", "Google Search Ads ('aircon service near me')", "Google Business Profile setup", "Weekly report for all platforms"],
+  },
+  {
+    name: "Google Ads",
+    price: "RM1,000",
+    points: ["Google Search Ads", "Show up for 'aircon service near me'", "Call & WhatsApp tracking", "Weekly report"],
+  },
+];
 
 export const caseStudy = {
   client: "Aircond Master",
@@ -67,7 +82,7 @@ export const included = [
   "Weekly testing and optimisation",
   "Simple weekly report: leads, cost per lead, results",
   "Ads for servicing, chemical wash, installation & repair",
-  "Optional: Google Ads & Google Business Profile setup",
+  "Google Ads & Google Business Profile setup (in the Google packages)",
 ];
 
 // Real Facebook recommendation, quoted as written.
@@ -90,5 +105,5 @@ export const faqs = [
   { q: "Do I need a website?", a: "No. Our ads send customers straight to your WhatsApp." },
   { q: "Where is your team based?", a: "We're a remote team and work with clients in Malaysia and the Middle East. Everything is handled on WhatsApp and online." },
   { q: "Is there a contract?", a: "No long contracts. Pay monthly and cancel anytime." },
-  { q: "Do you do Google Ads too?", a: "Yes, we can add Google Ads so you show up when people search 'aircon service near me'." },
+  { q: "Do you do Google Ads too?", a: "Yes. Google Ads alone is RM1,000/month, or RM2,000/month together with Facebook and Instagram, so you show up when people search 'aircon service near me'." },
 ];

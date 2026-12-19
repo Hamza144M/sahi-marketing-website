@@ -3,7 +3,7 @@ import "@fontsource-variable/plus-jakarta-sans";
 import { Check, ChevronDown, Clock, Megaphone, ShieldCheck, Snowflake, Users, Wind } from "lucide-react";
 import { FacebookIcon, WhatsappIcon } from "@/components/icons";
 import { site } from "@/lib/site";
-import { AIRCON_WA, caseStudy, faqs, included, pricing, problems, stats, steps, testimonial, why } from "@/lib/aircon";
+import { AIRCON_WA, caseStudy, faqs, included, packages, problems, stats, steps, testimonial, why } from "@/lib/aircon";
 
 const title = "Facebook Ads for Aircon Businesses in Malaysia | Sahi Marketing";
 const description =
@@ -189,23 +189,34 @@ export default function AirconPage() {
         <section className="bg-[#F2F8FC] py-16 md:py-24">
           <div className="mx-auto max-w-6xl px-5">
             <h2 className="text-3xl font-extrabold tracking-tight md:text-4xl">Simple monthly pricing</h2>
-            <div className="mt-10 max-w-xl rounded-3xl border-2 border-[#1E9BD7] bg-white p-7 md:p-9">
-              <p className="text-lg font-bold">Aircon Growth Package</p>
-              <p className="mt-2 text-4xl font-extrabold md:text-5xl">
-                <span className="text-xl font-semibold text-[#40566F]">from </span>
-                <span className="whitespace-nowrap">{pricing.monthly}<span className="text-xl font-semibold text-[#40566F]"> / month</span></span>
-              </p>
-              <p className="mt-4 flex gap-2.5 text-[16px] leading-relaxed text-[#33475F]">
-                <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#1E9BD7]" />
-                Your ad budget is paid directly from your card to Facebook. We never hold your money.
-              </p>
-              <ul className="mt-5 space-y-2">
-                {["No long contracts", "Cancel anytime", "Free ad plan before you decide"].map((x) => (
-                  <li key={x} className="flex gap-2.5 font-semibold"><Check className="h-5 w-5 text-[#1E9BD7]" strokeWidth={3} /> {x}</li>
-                ))}
-              </ul>
-              <WaButton className="mt-7 w-full">Ask About Pricing on WhatsApp</WaButton>
+            <p className="mt-3 flex max-w-2xl gap-2.5 text-[16px] leading-relaxed text-[#33475F]">
+              <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#1E9BD7]" />
+              Your ad budget is paid directly from your card to Facebook and Google. We never hold your money.
+            </p>
+            <div className="mt-10 grid gap-5 lg:grid-cols-3">
+              {packages.map((p) => (
+                <div key={p.name} className={`relative flex flex-col rounded-3xl bg-white p-7 ${p.featured ? "border-2 border-[#1E9BD7] shadow-[0_24px_60px_-30px_rgba(30,155,215,0.6)]" : "border border-[#D7E8F4]"}`}>
+                  {p.featured && (
+                    <span className="absolute -top-3.5 left-7 rounded-full bg-[#0B1F3A] px-3 py-1 text-xs font-bold text-white">All platforms</span>
+                  )}
+                  <h3 className="text-lg font-bold">{p.name}</h3>
+                  <p className="mt-2 whitespace-nowrap text-4xl font-extrabold">
+                    {p.price}<span className="text-lg font-semibold text-[#40566F]"> / month</span>
+                  </p>
+                  <ul className="mt-5 flex-1 space-y-2.5">
+                    {p.points.map((x) => (
+                      <li key={x} className="flex gap-2.5 text-[16px] leading-snug"><Check className="mt-0.5 h-5 w-5 shrink-0 text-[#1E9BD7]" strokeWidth={3} /> {x}</li>
+                    ))}
+                  </ul>
+                  <WaButton className="mt-7 w-full">Ask About This Package</WaButton>
+                </div>
+              ))}
             </div>
+            <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-2">
+              {["No long contracts", "Cancel anytime", "Free ad plan before you decide"].map((x) => (
+                <li key={x} className="flex gap-2.5 font-semibold"><Check className="h-5 w-5 text-[#1E9BD7]" strokeWidth={3} /> {x}</li>
+              ))}
+            </ul>
           </div>
         </section>
 
