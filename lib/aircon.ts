@@ -60,7 +60,7 @@ export const stats = [
   { value: "1,868", label: "WhatsApp conversations for a JB aircon business" },
   { value: "~RM6", label: "Average cost per conversation" },
   { value: "3+ years", label: "Running Facebook Ads" },
-  { value: "$30,000+", label: "Ad spend managed for clients" },
+  { value: "RM70,000+", label: "Ad spend managed for clients" },
 ];
 
 export const problems = [
