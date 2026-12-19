@@ -11,6 +11,9 @@ export const site = {
   instagram: "https://www.instagram.com/sahimarkeringagency/",
   // Google Tag Manager container (visitor analytics). Set to "" to turn tracking off.
   gtmId: process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-5DVHNHS6",
+  // Meta (Facebook) Pixel ID, e.g. "1234567890". Leave "" until you have it.
+  // When set, every WhatsApp button click also fires fbq("track", "Contact").
+  metaPixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID ?? "",
   // Free meeting booking. Hours are in your own time zone (Pakistan, UTC+5).
   // Visitors see the slots converted to their local time automatically.
   booking: {
