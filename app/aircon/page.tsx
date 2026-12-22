@@ -95,7 +95,7 @@ export default function AirconPage() {
         </section>
 
         {/* 4. Case study */}
-        <section className="bg-[#F2F8FC] py-16 md:py-24">
+        <section id="case-study" className="scroll-mt-20 bg-[#F2F8FC] py-16 md:py-24">
           <div className="mx-auto max-w-6xl px-5">
             <p className="text-sm font-bold text-[#155E86]">Case study</p>
             <h2 className="mt-2 text-3xl font-extrabold tracking-tight md:text-4xl">
@@ -154,7 +154,7 @@ export default function AirconPage() {
         </section>
 
         {/* 6. How it works */}
-        <section className="bg-[#F2F8FC] py-16 md:py-24">
+        <section id="how-it-works" className="scroll-mt-20 bg-[#F2F8FC] py-16 md:py-24">
           <div className="mx-auto max-w-6xl px-5">
             <h2 className="text-3xl font-extrabold tracking-tight md:text-4xl">How it works</h2>
             <ol className="mt-10 grid gap-4 md:grid-cols-3">
@@ -187,7 +187,7 @@ export default function AirconPage() {
         </section>
 
         {/* 8. Pricing */}
-        <section className="bg-[#F2F8FC] py-16 md:py-24">
+        <section id="pricing" className="scroll-mt-20 bg-[#F2F8FC] py-16 md:py-24">
           <div className="mx-auto max-w-6xl px-5">
             <h2 className="text-3xl font-extrabold tracking-tight md:text-4xl">Simple monthly pricing</h2>
             <p className="mt-3 flex max-w-2xl gap-2.5 text-[16px] leading-relaxed text-[#33475F]">
@@ -260,7 +260,7 @@ export default function AirconPage() {
         </section>
 
         {/* 11. FAQ */}
-        <section className="py-16 md:py-24">
+        <section id="faq" className="scroll-mt-20 py-16 md:py-24">
           <div className="mx-auto max-w-3xl px-5">
             <h2 className="text-3xl font-extrabold tracking-tight md:text-4xl">Questions</h2>
             <div className="mt-8 divide-y divide-[#E3EEF6] rounded-2xl border border-[#E3EEF6]">
