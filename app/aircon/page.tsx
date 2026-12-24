@@ -5,20 +5,57 @@ import { FacebookIcon, WhatsappIcon } from "@/components/icons";
 import { site } from "@/lib/site";
 import { AIRCON_WA, caseStudy, faqs, included, packages, problems, stats, steps, testimonial, why } from "@/lib/aircon";
 
-const title = "Facebook Ads for Aircon Businesses in Malaysia | Sahi Marketing";
+const title = "Aircond Marketing Agency Malaysia | Facebook Ads for Aircon";
 const description =
-  "We run Facebook Ads for aircon service companies in Malaysia. A Johor Bahru client got 1,868 WhatsApp enquiries at about RM6 each. Get your free ad plan.";
+  "Sahi Marketing is an aircond marketing agency in Malaysia. Facebook & Google Ads for aircon businesses. 1,868 WhatsApp leads for a JB client. Free ad plan.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
   description,
-  keywords: ["Facebook Ads Malaysia", "aircon Facebook Ads", "aircond marketing", "aircon business marketing", "Johor Bahru Facebook Ads", "WhatsApp leads Malaysia"],
+  keywords: [
+    "aircond marketing agency",
+    "aircond marketing agency Malaysia",
+    "aircon marketing agency",
+    "aircond marketing",
+    "aircon marketing Malaysia",
+    "Facebook Ads for aircon",
+    "aircon Facebook Ads",
+    "Facebook Ads Malaysia",
+    "Johor Bahru Facebook Ads",
+    "WhatsApp leads Malaysia",
+  ],
   alternates: { canonical: "/aircon" },
   openGraph: { type: "website", url: "/aircon", title, description, locale: "en_MY", siteName: site.name },
   twitter: { card: "summary_large_image", title, description },
 };
 
 const wa = { href: AIRCON_WA, target: "_blank", rel: "noopener noreferrer" } as const;
+
+const pageUrl = `${site.url}/aircon`;
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Aircond Marketing Agency Malaysia",
+    serviceType: "Aircond marketing: Facebook Ads, Instagram Ads and Google Ads for aircon businesses",
+    url: pageUrl,
+    description,
+    areaServed: { "@type": "Country", name: "Malaysia" },
+    provider: { "@type": "ProfessionalService", name: site.name, url: site.url, telephone: "+923426990105" },
+    offers: packages.map((p) => ({
+      "@type": "Offer",
+      name: p.name,
+      priceCurrency: "MYR",
+      price: p.price.replace(/[^0-9.]/g, ""),
+      url: `${pageUrl}#pricing`,
+    })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  },
+];
 
 function WaButton({ children, big = false, className = "" }: { children: React.ReactNode; big?: boolean; className?: string }) {
   return (
@@ -55,6 +92,7 @@ export default function AirconPage() {
         </div>
       </header>
 
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <main id="main">
         {/* 2. Hero */}
         <section className="relative overflow-hidden bg-gradient-to-b from-[#F2F8FC] to-white">
